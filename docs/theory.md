@@ -88,9 +88,12 @@ The structure depends on the state through the supports of its marginals, so $\|
 ## 5. Open questions
 
 1. Is $m_3$ trivial for every multi-qubit state?
-2. Which correlation does $\langle\beta,\alpha,\alpha\rangle$ detect?
-3. Are there states with the same Betti numbers and isomorphic cup product rings that $m_3$ separates?
-4. Are GHZ and W states formal?
+2. Which correlation does $\langle\beta,\alpha,\alpha\rangle$ detect? Partial answer, with a conjecture, in [hypergraph_states.md](hypergraph_states.md), section 4.
+
+Answered in [hypergraph_states.md](hypergraph_states.md):
+
+- $m_3$ separates states with the same Betti numbers, isomorphic (zero) cup product rings and the same entangled pairs.
+- Qubit GHZ and W states are formal for every $n\ge3$.
 
 ## References
 

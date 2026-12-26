@@ -3,6 +3,7 @@
 from .dga import FiniteDGA, exterior_dga
 from .entanglement import EntanglementDGA
 from .exact import ExactThreeParty
+from .hypergraph import hypergraph_betti, hypergraph_state
 from .obstruction import M3Obstruction, m3_obstruction
 from .transfer import TransferredStructure
 
@@ -14,5 +15,7 @@ __all__ = [
     "M3Obstruction",
     "TransferredStructure",
     "exterior_dga",
+    "hypergraph_betti",
+    "hypergraph_state",
     "m3_obstruction",
 ]

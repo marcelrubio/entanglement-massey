@@ -1,0 +1,22 @@
+{
+  "classes with full local ranks": 1763,
+  "stratum": {
+    "Jordan block, m3 nonzero": 26,
+    "diagonalisable, m3 zero": 71
+  },
+  "examples": {
+    "Jordan block, m3 nonzero": [
+      "000",
+      "011",
+      "101",
+      "122"
+    ],
+    "diagonalisable, m3 zero": [
+      "000",
+      "001",
+      "012",
+      "022",
+      "110"
+    ]
+  }
+}
