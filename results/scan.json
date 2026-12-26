@@ -1,0 +1,118 @@
+{
+  "2x2x2, equal weight, all": {
+    "tested": 127,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x2x2, random": {
+    "tested": 1000,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x2x2x2, equal weight, up to 6 terms": {
+    "tested": 4943,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x2x2x2, random sparse": {
+    "tested": 1000,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x2x3, equal weight, all": {
+    "tested": 2047,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x2x4, equal weight, up to 6 terms": {
+    "tested": 4943,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "2x3x3, equal weight, 4 terms": {
+    "tested": 680,
+    "removable": 0,
+    "nontrivial": 16,
+    "examples": [
+      [
+        "000",
+        "011",
+        "101",
+        "122"
+      ],
+      [
+        "000",
+        "011",
+        "102",
+        "120"
+      ],
+      [
+        "000",
+        "011",
+        "110",
+        "122"
+      ],
+      [
+        "000",
+        "011",
+        "112",
+        "121"
+      ],
+      [
+        "000",
+        "012",
+        "101",
+        "120"
+      ]
+    ]
+  },
+  "3x3x3, equal weight, 3 terms": {
+    "tested": 325,
+    "removable": 0,
+    "nontrivial": 0,
+    "examples": []
+  },
+  "3x3x3, equal weight, 4 terms": {
+    "tested": 2600,
+    "removable": 0,
+    "nontrivial": 96,
+    "examples": [
+      [
+        "000",
+        "011",
+        "101",
+        "122"
+      ],
+      [
+        "000",
+        "011",
+        "101",
+        "212"
+      ],
+      [
+        "000",
+        "011",
+        "101",
+        "220"
+      ],
+      [
+        "000",
+        "011",
+        "102",
+        "120"
+      ],
+      [
+        "000",
+        "011",
+        "102",
+        "210"
+      ]
+    ]
+  }
+}

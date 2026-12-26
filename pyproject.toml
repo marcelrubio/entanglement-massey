@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entanglement-massey"
+version = "0.1.0"
+description = "Homotopy transfer and Massey products for the entanglement cohomology of multipartite pure states"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["numpy>=1.24", "scipy>=1.10", "sympy>=1.12"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+examples = ["matplotlib", "jupyter"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E741", "B905", "B023"]
